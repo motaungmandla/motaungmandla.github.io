@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: img/caculator.png
+image: img/Capturev.PNG
 title: "Chatbot"
 # All dates must be YYYY-MM-DD format!
 date: 2025-05-25
