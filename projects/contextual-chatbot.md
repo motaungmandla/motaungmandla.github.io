@@ -2,7 +2,7 @@
 layout: project
 type: project
 image: img/bot.png
-title: "Contextual Chatbot (From Scratch)"
+title: "Contextual Chatbot"
 date: 2026-08-10
 published: true
 labels:
