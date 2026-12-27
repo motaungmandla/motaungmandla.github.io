@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: img/caculator.png
+image: img/calculator.png
 title: "Algebraic Calculator"
 # All dates must be YYYY-MM-DD format!
 date: 2022-04-12
