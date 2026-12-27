@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: img/caculator.png
+image: img/online.PNG
 title: "Fast Learning"
 # All dates must be YYYY-MM-DD format!
 date: 2025-05-25
