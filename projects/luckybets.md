@@ -14,7 +14,7 @@ labels:
 summary: "A full-stack MERN sandbox demonstrating live API integration, stateful interactive systems, and production deployment."
 ---
 
-<img class="img-fluid" src="../img/luckybets.png" alt="IMAGE" width="200">
+<img class="img-fluid" src="../img/luckybets.png" alt="IMAGE">
 
 > **⚠️ Sandbox / Technical Demo:** This is a play-money environment. No real deposits or withdrawals. Live odds are fetched via API for demonstration purposes only.
 
