@@ -43,6 +43,14 @@ a {
   text-decoration: none;
 }
 
+/* Force uniform project card thumbnails */
+.card .rounded-start {
+  width: 280px !important;
+  height: 225px !important;
+  object-fit: cover !important;
+  object-position: center !important;
+}
+
 .rounded-circle {
   border-color: var(--tf-blue1);
   border-style: solid;
