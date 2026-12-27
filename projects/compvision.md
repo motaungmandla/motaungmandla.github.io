@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: img/eyesimg.png
+image: img/pp.PNG
 title: "Eye Detector and Overlay"
 # All dates must be YYYY-MM-DD format!
 date: 2025-05-28
