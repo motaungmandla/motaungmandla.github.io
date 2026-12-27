@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: img/whisper-sesotho.png
+image: img/asr.png
 title: "Sesotho Audio Transcription (Whisper-Tiny)"
 date: 2026-07-20
 published: true
