@@ -1,12 +1,12 @@
 {
   "basics": {
     "name": "Motaung Mandla",
-    "label": "Student | Aspiring Cybersecurity & ML Engineer",
+    "label": "ML & Cybersecurity Engineer · Author, SeSoDa (DHASA/RAIL 2025)",
     "picture": "https://github.com/motaungmandla.png",
     "email": "maxphin21@gmail.com",
     "phone": "+266 6397 3129",
-    "website": "https://motaungmandla.github.io", 
-    "summary": "I am studying B.Sc. Mathematics and Computer Science in the Department of Mathematics and Computer Science (MACS) at the National University of Lesotho. Expected to graduate in Spring 2026.",
+    "website": "https://motaungmandla.github.io",
+    "summary": "B.Sc. Mathematics & Computer Science, National University of Lesotho (2026). I build language AI for Sesotho on limited compute — published the SeSoDa dataset (2025) — and ship deployed MERN systems for trade and data.",
     "location": {
       "city": "Maseru",
       "region": "Roma",
@@ -16,32 +16,17 @@
       {
         "network": "GitHub",
         "username": "motaungmandla",
-        "url": "https://github.com/motaungmandla" 
+        "url": "https://github.com/motaungmandla"
       }
     ]
   },
   "interests": [
-    {
-      "name": "Data Analysis"
-    },
-    {
-      "name": "Data Mining"
-    },
-    {
-      "name": "Machine Learning"
-    },
-    {
-      "name": "Software Development"
-    },
-    {
-      "name": "Deep Learning"
-    },
-    {
-      "name": "Human-Computer Interaction"
-    },
-    {
-      "name": "Cybersecurity"
-    }
+    { "name": "Machine Learning (Low-Resource NLP, ASR/TTS, LoRA fine-tuning)" },
+    { "name": "Cybersecurity" },
+    { "name": "Software Development (MERN, Flutter)" },
+    { "name": "Deep Learning (PyTorch, HuggingFace)" },
+    { "name": "Human-Computer Interaction" },
+    { "name": "Data Analysis & Mining" }
   ],
   "work": [
     {
@@ -65,26 +50,10 @@
     }
   ],
   "projects": [
-    {
-      "name": "MovieTree",
-      "description": "Browse and explore movies using TMDb API.",
-      "url": "https://movietree.vercel.app" 
-    },
-    {
-      "name": "Personal Portfolio",
-      "description": "Showcase of skills, certifications, and projects.",
-      "url": "https://motaung.vercel.app" 
-    },
-    {
-      "name": "Motaung Inc.",
-      "description": "Simulated tech startup homepage.",
-      "url": "https://motaunginc.vercel.app" 
-    },
-    {
-      "name": "GitHub Profile",
-      "description": "Static site with project links and CV.",
-      "url": "https://motaungmandla.github.io" 
-    }
+    { "name": "MovieTree", "description": "Browse and explore movies using TMDb API.", "url": "https://movietree.vercel.app" },
+    { "name": "Personal Portfolio", "description": "Showcase of skills, certifications, and projects.", "url": "https://motaung.vercel.app" },
+    { "name": "Motaung Inc.", "description": "Simulated tech startup homepage.", "url": "https://motaunginc.vercel.app" },
+    { "name": "GitHub Profile", "description": "Static site with project links and CV.", "url": "https://motaungmandla.github.io" }
   ],
   "education": [
     {
@@ -97,9 +66,8 @@
         "Mathematics",
         "Computer Science",
         "Ethical Hacker (CISCO certificate)",
-        "Introduction to Data Science(CISCO certificate)",
-        "Introduction to Cyber Security(CISCO certificate)", 
-        "Find certs here: https://github.com/motaungmandla/motaungmandla.github.io/"
+        "Introduction to Data Science (CISCO certificate)",
+        "Introduction to Cyber Security (CISCO certificate)"
       ]
     }
   ],
@@ -108,48 +76,24 @@
       "name": "Introduction to Cybersecurity",
       "date": "2025-06",
       "issuer": "Cisco Networking Academy",
-      "url": "https://motaungmandla.github.io/certificates/I2CSUpdate20250606-25.pdf" 
+      "url": "https://motaungmandla.github.io/certificates/I2CSUpdate20250606-25.pdf"
     }
   ],
   "skills": [
     {
       "name": "Languages and Frameworks",
       "level": "Proficient",
-      "keywords": [
-        "Dart/Flutter",
-        "Python",
-        "C/C++",
-        "Java",
-        "R",
-        "Ruby",
-        "MERN stack",
-        "PyTorch",
-        "NLP with Python",
-        "Flask"
-      ]
+      "keywords": ["Dart/Flutter", "Python", "C/C++", "Java", "R", "Ruby", "MERN stack", "PyTorch", "NLP with Python", "Flask"]
     },
     {
       "name": "Toolsets / OS",
       "level": "Proficient",
-      "keywords": [
-        "Windows",
-        "Kali Linux",
-        "Git/GitHub",
-        "Shell Scripting"
-      ]
+      "keywords": ["Windows", "Kali Linux", "Git/GitHub", "Shell Scripting"]
     }
   ],
   "awards": [
-    {
-      "title": "Overall Top Candidate in Mathematics (Matric)",
-      "date": "2020-12",
-      "awarder": "Department of Basic Education (DBE), South Africa"
-    },
-    {
-      "title": "First Place in General Academic Performance",
-      "date": "2020-12",
-      "awarder": "Gauteng West District"
-    }
+    { "title": "Overall Top Candidate in Mathematics (Matric)", "date": "2020-12", "awarder": "Department of Basic Education (DBE), South Africa" },
+    { "title": "First Place in General Academic Performance", "date": "2020-12", "awarder": "Gauteng West District" }
   ],
   "volunteer": [
     {
@@ -162,8 +106,6 @@
     }
   ],
   "references": [
-    {
-      "name": "Available upon request"
-    }
+    { "name": "Available upon request" }
   ]
 }
