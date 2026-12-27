@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: img/caculator.png
+image: img/shot.png
 title: "Movie Recommendation System"
 # All dates must be YYYY-MM-DD format!
 date: 2025-05-25
