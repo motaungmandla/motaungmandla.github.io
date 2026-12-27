@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: img/nllb-sesotho.png
+image: img/nllb.png
 title: "NLLB-200 Fine-Tuning for Sesotho Translation"
 date: 2026-06-15
 published: true
