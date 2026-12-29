@@ -33,6 +33,13 @@ a {
   text-decoration: none;
 }
 
+/* Force uniform project card thumbnails */
+.card .rounded-start {
+  width: 280px !important;
+  height: 225px !important;
+  object-fit: cover !important;
+  object-position: center !important;
+}
 /* Simplify the styling of the bottom of Essay cards. */
 .card-footer {
   background-color: var(--bs-white);
