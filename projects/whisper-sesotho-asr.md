@@ -28,4 +28,4 @@ Armed with the custom tokenizer, I fine-tuned OpenAI's **Whisper-tiny** model. T
 ## Models & Inference
 - **Models:** Uploaded to Google Drive for community use. [Link to GDrive Folder]
 - **Inference Demo:** Watch the model transcribe live audio below:
-> *(https://youtu.be/RbgsU2eKRww?si=8hVMbdPXyV5ch1SL)*
+> https://youtu.be/RbgsU2eKRww?si=8hVMbdPXyV5ch1SL
