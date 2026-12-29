@@ -26,6 +26,5 @@ Instead of forcing a square peg into a round hole, I trained a **custom Sentence
 Armed with the custom tokenizer, I fine-tuned OpenAI's **Whisper-tiny** model. The results were a massive improvement. The model now successfully transcribes Sesotho audio, handling non-speech elements and varying accents.
 
 ## Models & Inference
-- **Models:** Uploaded to Google Drive for community use. [Link to GDrive Folder]
 - **Inference Demo:** Watch the model transcribe live audio below:
-> https://youtu.be/RbgsU2eKRww?si=8hVMbdPXyV5ch1SL
+> [Demo](https://youtu.be/RbgsU2eKRww?si=8hVMbdPXyV5ch1SL)
